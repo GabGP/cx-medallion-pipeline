@@ -6,13 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="https://datastudio.google.com/reporting/749f9492-4bf4-43f2-ace8-2d5bda8aaf98">
+  <a href="https://datastudio.google.com/reporting/7c663cd7-1297-4752-a202-b0032d4da5ed">
     <img src="docs/dashboard_overview.png" width="820" alt="Contact Center Performance 2024 dashboard: KPI cards for 71,028 calls, average satisfaction 6.88, 64% resolved on first contact, 56.8% answered within a minute, 15% escalated and 5.73 minutes average hold; charts of calls by month, satisfaction by call reason and hold time by call reason, where billing reasons stand out">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://datastudio.google.com/reporting/749f9492-4bf4-43f2-ace8-2d5bda8aaf98"><b>Open the live dashboard →</b></a>
+  <a href="https://datastudio.google.com/reporting/7c663cd7-1297-4752-a202-b0032d4da5ed"><b>Open the live dashboard</b></a>
 </p>
 
 ---
